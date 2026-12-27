@@ -1,0 +1,6 @@
+2026-12-27 10:01:12 INFO  [AuthService] User login successful: user_id=1042
+2026-12-27 10:02:45 ERROR [PaymentGateway] Connection timeout after 5000ms (tx_id=TXN9821)
+2026-12-27 10:03:10 WARN  [DiskMonitor] /var/log disk usage reached 85%
+2026-12-27 10:05:01 ERROR [DatabasePool] Failed to acquire connection: max pool size reached
+2026-12-27 10:06:22 INFO  [OrderService] Order #ORD5541 processed successfully
+2026-12-27 10:08:15 CRITICAL [PayrollApp] Service crashed unexpectedly (exit code 137)
